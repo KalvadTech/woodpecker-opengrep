@@ -2,7 +2,7 @@ FROM alpine:3.24
 
 RUN apk update && apk upgrade && apk add --no-cache curl ca-certificates git
 
-ARG OPENGREP_VERSION=v2.0.0
+ARG OPENGREP_VERSION=v2.1.0
 
 # Since 2.0.0, Opengrep ships a single static binary per architecture
 # (opengrep_linux_x86 / opengrep_linux_aarch64) instead of the old
